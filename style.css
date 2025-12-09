@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+:root {
+    --color500: #F51928;
+}
+
+
+
+ol {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+    color: white;
+}
+
+ol :hover {
+    cursor: pointer;
+    color: var(--color500);
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    gap: 220px;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    }
+
+
+
+    .logo-principal {
+        width: 160px;
+        height: 30;
+        fill: #F51928;
+        cursor: pointer;
+        }
+    
+
+    .botones-izq {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        cursor: pointer;
+        width: 175px;   
+        height: 70px;
+        align-items: center;
+        gap: 30px;
+    }
+
+   
+
+    .boton {
+        border: none;
+        padding: 0;
+        border-radius: 0;
+        background: none;
+        display: inline;
+        display: flex;
+        justify-content: center;
+    }
